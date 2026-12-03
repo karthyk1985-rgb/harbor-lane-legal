@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harbor Lane Legal: 3 first-screen variants</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet"><style>
+:root{
+--paper:#F4EFE6; --paper-2:#ECE5D8; --card:#FBF8F2;
+--ink:#14211F; --ink-2:#4B5654; --ink-3:#7C8482;
+--harbor:#0E5A55; --harbor-2:#0A4642; --harbor-soft:#DCE8E4;
+--clay:#C8643F; --line:#D9D1C2;
+--serif:"Fraunces",Georgia,serif; --sans:"Inter Tight",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.page{min-height:100vh;display:flex;flex-direction:column}
+
+.nav{display:flex;align-items:center;justify-content:space-between;padding:26px 72px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{width:34px;height:34px;flex:none}
+.wordmark{display:flex;flex-direction:column;line-height:1}
+.wordmark b{font-family:var(--serif);font-weight:500;font-size:22px;letter-spacing:-.01em}
+.wordmark i{font-style:normal;font-size:10.5px;letter-spacing:.34em;color:var(--ink-2);margin-top:5px}
+.concept{margin-left:10px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);border:1px solid var(--line);border-radius:99px;padding:5px 10px}
+.links{display:flex;align-items:center;gap:36px;font-size:15px;color:var(--ink-2)}
+.links .phone{color:var(--ink);font-weight:500;display:flex;align-items:center;gap:8px}
+.links .phone svg{width:15px;height:15px}
+
+.trust{display:flex;justify-content:center;gap:0;border-top:1px solid var(--line);font-size:14.5px;color:var(--ink-2)}
+.trust span{display:flex;align-items:center;gap:10px;padding:22px 34px}
+.trust span+span{border-left:1px solid var(--line)}
+.trust svg{width:16px;height:16px;color:var(--harbor);flex:none}
+
+.eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--harbor);font-weight:600}
+h1{font-family:var(--serif);font-weight:400;letter-spacing:-.025em;line-height:1.02}
+h1 em{font-style:italic;color:var(--harbor)}
+.sub{font-size:20px;line-height:1.5;color:var(--ink-2);max-width:30ch}
+.cta{display:inline-flex;align-items:center;gap:14px;background:var(--harbor);color:#F4EFE6;font-size:17px;font-weight:500;padding:19px 26px 19px 30px;border-radius:999px;transition:background .2s}
+.cta:hover{background:var(--harbor-2)}
+.cta svg{width:18px;height:18px}
+@media (max-width:640px){
+.nav{padding:16px 20px}
+.brand svg{width:28px;height:28px}
+.wordmark b{font-size:18px}
+.wordmark i{font-size:9px;letter-spacing:.3em;margin-top:4px}
+.concept{display:none}
+.links{gap:0}
+.links a:not(.phone){display:none}
+.links .phone span{display:none}
+.links .phone{width:40px;height:40px;border:1px solid var(--line);border-radius:50%;justify-content:center}
+.trust{flex-wrap:wrap;justify-content:flex-start;font-size:13px;border-top:0;gap:8px 16px;padding:0}
+.trust span{padding:0}
+.trust span+span{border-left:0}
+.trust svg{width:14px;height:14px}
+.sub{font-size:17px}
+.cta{width:100%;justify-content:center;font-size:16px;padding:17px 22px}
+}
+</style>
+<style>.wrap{max-width:920px;margin:0 auto;padding:72px 28px}h1{font-size:56px;margin:14px 0 18px}p{color:var(--ink-2);font-size:18px;line-height:1.55;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}.grid a{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}.grid a:hover{border-color:var(--harbor)}
+.grid b{font-family:var(--serif);font-weight:500;font-size:24px;display:block;margin:6px 0 8px}.grid span{font-size:15px;color:var(--ink-2)}.k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--harbor);font-weight:600}
+.agentlink{margin-top:28px;display:inline-flex}@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:40px}}</style></head>
+<body><div class="wrap"><span class="k">Agentplace test task · Concept</span><h1>Harbor Lane Legal: 3 first screens</h1>
+<p>Harbor Lane Legal is a made-up general practice firm in Austin, Texas, built as a concept. Each version leads to the same intake agent, with the same audience and the same target action: the visitor sends at least 1 message to the assistant.</p>
+<div class="grid"><a href="a/"><span class="k">A · Control</span><b>Clarity</b><span>Not sure what kind of lawyer you need?</span></a>
+<a href="b/"><span class="k">B</span><b>Always On</b><span>Legal worries don't keep office hours.</span></a>
+<a href="c/"><span class="k">C</span><b>The Agent Is the Page</b><span>What's going on?</span></a></div>
+<a class="cta agentlink" href="https://4va5qnvtg03v.run.agentplace.io" target="_blank" rel="noopener">Open the intake agent <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></body></html>
