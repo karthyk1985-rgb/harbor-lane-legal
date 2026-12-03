@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harbor Lane Legal: Variant A, Clarity</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet"><style>
+:root{
+--paper:#F4EFE6; --paper-2:#ECE5D8; --card:#FBF8F2;
+--ink:#14211F; --ink-2:#4B5654; --ink-3:#7C8482;
+--harbor:#0E5A55; --harbor-2:#0A4642; --harbor-soft:#DCE8E4;
+--clay:#C8643F; --line:#D9D1C2;
+--serif:"Fraunces",Georgia,serif; --sans:"Inter Tight",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.page{min-height:100vh;display:flex;flex-direction:column}
+
+.nav{display:flex;align-items:center;justify-content:space-between;padding:26px 72px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{width:34px;height:34px;flex:none}
+.wordmark{display:flex;flex-direction:column;line-height:1}
+.wordmark b{font-family:var(--serif);font-weight:500;font-size:22px;letter-spacing:-.01em}
+.wordmark i{font-style:normal;font-size:10.5px;letter-spacing:.34em;color:var(--ink-2);margin-top:5px}
+.concept{margin-left:10px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);border:1px solid var(--line);border-radius:99px;padding:5px 10px}
+.links{display:flex;align-items:center;gap:36px;font-size:15px;color:var(--ink-2)}
+.links .phone{color:var(--ink);font-weight:500;display:flex;align-items:center;gap:8px}
+.links .phone svg{width:15px;height:15px}
+
+.trust{display:flex;justify-content:center;gap:0;border-top:1px solid var(--line);font-size:14.5px;color:var(--ink-2)}
+.trust span{display:flex;align-items:center;gap:10px;padding:22px 34px}
+.trust span+span{border-left:1px solid var(--line)}
+.trust svg{width:16px;height:16px;color:var(--harbor);flex:none}
+
+.eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--harbor);font-weight:600}
+h1{font-family:var(--serif);font-weight:400;letter-spacing:-.025em;line-height:1.02}
+h1 em{font-style:italic;color:var(--harbor)}
+.sub{font-size:20px;line-height:1.5;color:var(--ink-2);max-width:30ch}
+.cta{display:inline-flex;align-items:center;gap:14px;background:var(--harbor);color:#F4EFE6;font-size:17px;font-weight:500;padding:19px 26px 19px 30px;border-radius:999px;transition:background .2s}
+.cta:hover{background:var(--harbor-2)}
+.cta svg{width:18px;height:18px}
+@media (max-width:640px){
+.nav{padding:16px 20px}
+.brand svg{width:28px;height:28px}
+.wordmark b{font-size:18px}
+.wordmark i{font-size:9px;letter-spacing:.3em;margin-top:4px}
+.concept{display:none}
+.links{gap:0}
+.links a:not(.phone){display:none}
+.links .phone span{display:none}
+.links .phone{width:40px;height:40px;border:1px solid var(--line);border-radius:50%;justify-content:center}
+.trust{flex-wrap:wrap;justify-content:flex-start;font-size:13px;border-top:0;gap:8px 16px;padding:0}
+.trust span{padding:0}
+.trust span+span{border-left:0}
+.trust svg{width:14px;height:14px}
+.sub{font-size:17px}
+.cta{width:100%;justify-content:center;font-size:16px;padding:17px 22px}
+}
+</style>
+<style>
+.hero{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;padding:56px 72px 64px}
+.copy{display:flex;flex-direction:column;gap:28px}
+h1{font-size:76px}
+.map{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:30px 34px 34px;box-shadow:0 30px 60px -40px rgba(20,33,31,.35)}
+.map header{display:grid;grid-template-columns:1fr 64px 220px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);padding-bottom:16px;border-bottom:1px dashed var(--line)}
+.map header span:last-child{grid-column:3}
+.map ul{list-style:none}
+.map li{display:grid;grid-template-columns:1fr 64px 220px;align-items:center;padding:20px 0;border-bottom:1px dashed var(--line)}
+.map li:last-child{border-bottom:0;padding-bottom:4px}
+.map q{font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.35;color:var(--ink);quotes:"\201C" "\201D"}
+.wire{height:1px;background:var(--ink-3);position:relative;margin:0 10px}
+.wire::after{content:"";position:absolute;right:-1px;top:-4px;border:4.5px solid transparent;border-left:7px solid var(--ink-3);border-right:0}
+.tag{justify-self:start;background:var(--harbor-soft);color:var(--harbor-2);font-size:14.5px;font-weight:500;line-height:1.3;padding:9px 14px;border-radius:10px}
+.map li:first-child .tag{background:var(--harbor);color:var(--paper)}
+@media (max-width:640px){
+.hero{display:contents}
+.copy{order:1;padding:28px 20px 22px;gap:18px}
+.trust{order:2;padding:0 20px 26px}
+.visual{order:3;padding:0 20px 28px}
+h1{font-size:44px}
+.map{padding:18px 18px 20px;border-radius:20px}
+.map header{display:none}
+.map li{grid-template-columns:1fr;gap:10px;padding:14px 0}
+.map q{font-size:16.5px}
+.wire{display:none}
+.tag{font-size:13px;padding:7px 11px}
+}
+</style></head>
+<body><div class="page">
+<header class="nav">
+<a class="brand" href="#"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="9" fill="#0E5A55"/><circle cx="17" cy="12" r="3.2" fill="#C8643F"/><path d="M7.5 19.5c3.2 0 3.2-2.6 6.4-2.6s3.2 2.6 6.3 2.6 3.2-2.6 6.3-2.6" stroke="#F4EFE6" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M7.5 24.5c3.2 0 3.2-2.6 6.4-2.6s3.2 2.6 6.3 2.6 3.2-2.6 6.3-2.6" stroke="#F4EFE6" stroke-opacity=".5" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg><span class="wordmark"><b>Harbor Lane</b><i>LEGAL</i></span><span class="concept">Concept firm</span></a>
+<nav class="links"><a href="#">Services</a><a href="#">How it works</a><a href="#">Our lawyers</a><a class="phone" href="tel:5125550142"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>(512) 555-0142</span></a></nav>
+</header>
+<main class="hero">
+<div class="copy">
+<p class="eyebrow">Austin, Texas · 4 lawyers, 4 services</p>
+<h1>Not sure what kind of lawyer <em>you need?</em></h1>
+<p class="sub">Describe it in plain words. Our assistant finds the right service and gets your request to the right lawyer.</p>
+<div><a class="cta" href="https://4va5qnvtg03v.run.agentplace.io" target="_blank" rel="noopener">Describe your situation <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</div>
+<div class="visual"><div class="map"><header><span>What you tell us</span><span>Where it goes</span></header><ul><li><q>My landlord kept my deposit after I moved out.</q><span class="wire" aria-hidden="true"></span><span class="tag">Landlord and tenant</span></li><li><q>I want my kids looked after if something happens to me.</q><span class="wire" aria-hidden="true"></span><span class="tag">Wills and estate planning</span></li><li><q>We're separating and I don't know where to start.</q><span class="wire" aria-hidden="true"></span><span class="tag">Family matters</span></li><li><q>A client still hasn't paid my invoice.</q><span class="wire" aria-hidden="true"></span><span class="tag">Small business contracts and unpaid invoices</span></li></ul></div></div>
+</main>
+<div class="trust"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Free first review</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Reply within 1 business day</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>Private intake</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg>Not legal advice</span></div>
+</div></body></html>
